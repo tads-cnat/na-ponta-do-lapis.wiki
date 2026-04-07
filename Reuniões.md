@@ -1,12 +1,36 @@
+# Reunião - 07/04/2026
+## O que fizemos?
+- Diagramas 4+1
+- Reunião com o cliente
+- Pastas das entidades (Usuário, Post)
+
+Em progresso:
+- Modelo Objeto Relacional
+- Detalhamento dos UC
+
+Na reunião:
+- Validação dos diagramas
+- Elencar as entidades do UC principal
+- Perfis de usuário (Pessoa, Visitante, Usuário, Admin, AdministradorFamilia)
+ a) Trabalhar com papeis ('ADMIN', 'USER') e permitir a utilização de certos módulos com base nas permissões
+ b) Disponibilizar algumas funcionalidades para o visitante (acesso sem estar logado)
+
+## Dificuldades?
+## O que faremos?
+ - Elencar as principais entidades do UC principal (Usuário, Transacao, ContaFinanceira, Marcador, Meta)
+ - Criar CRUD endpoint das entidades (CDU Principal Implementado - Backend)
+ - Detalhamento do CDU Principal (CRUD Transações)
+ - Modelo Objeto-Relacional (Diagrama de Classe e Modelos django)
+
 # Reunião - 31/03/2026
 Entregas E1 (apresentação 12/05):
+- [ ] Diagramas de Contexto, Container
 - [ ] Modelo Objeto-Relacional(Diagrama de Classe e Modelos django)
 - [X] Documento de Riscos, Glossário
 - [ ] Detalhamento do CDU Principal (CRUD Transações)
 - [ ] Documentação com swagger (PDF nos docs)
 - [ ] CDU Principal Implementado - Frontend (Integrado com o backend)
 - [ ] CDU Principal Implementado - Backend
-- [ ] Diagramas de Contexto, Container
 
 Entregas E2:
 A verificar com professores das disciplinas:
