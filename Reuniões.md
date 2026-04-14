@@ -1,3 +1,33 @@
+# Reunião - 14/04/2026
+
+Entregas E1 (apresentação 12/05):
+- [X] CDU Principal Implementado - Backend
+- [X] Documento de Riscos, Glossário
+- [X] Detalhamento do CDU Principal (CRUD Transações)
+
+- [ ] Diagramas de Contexto, Container
+- [ ] Modelo Objeto-Relacional (Diagrama de Classe e Modelos django)
+- [ ] Documentação com swagger (PDF nos docs)
+- [ ] CDU Principal Implementado - Frontend (Integrado com o backend)
+
+Testamos sistema Codespaces (pendente)
+CRUD Entidades
+
+## O que fizemos?
+ - Elencar as principais entidades do UC principal (Usuário, Transacao, ContaFinanceira, Meta)
+ - Criar CRUD endpoint das entidades (CDU Principal Implementado - Backend)
+ - Detalhamento do CDU Principal (CRUD Transações)
+ - Modelo Objeto-Relacional (Diagrama de Classe e Modelos django)
+
+## Dificuldades?
+## O que faremos?
+- Ajustar o Codespaces para executar o projeto ou configurar de acordo com as máquinas do Lab 12 (Bruno)
+- Elencar as principais entidades do UC principal (Marcador) - Wagner
+- Ajuste de endpoint: transacoes (pede dados que não precisa passar), conta
+- Diagramas de Contexto, Container
+- Modelo Objeto-Relacional (Diagrama de Classe e Modelos django)
+
+
 # Reunião - 07/04/2026
 ## O que fizemos?
 - Diagramas 4+1
