@@ -23,7 +23,7 @@
 - CDU Principal Implementado - Frontend (Integrado com o backend)
 - Revisar Doc. Visão: foco em regras de negócio e requisitos funcionais
 - Revisar Figma (Cadastro, colocar * nos campos obrigatórios; desenvolver campo termos e políticas; falta Conta, Família, Dashboard e Configurações)
-- 
+- Criar apresentação para a E1
 
 
 # Reunião - 14/04/2026
