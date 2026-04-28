@@ -1,3 +1,30 @@
+# Reunião - 28/04/2026
+Entregas E1 (apresentação 12/05):
+- [X] CDU Principal Implementado - Backend
+- [X] Documento de Riscos, Glossário
+- [X] Detalhamento do CDU Principal (CRUD Transações)
+- [X] Diagramas de Contexto, Container
+- [X] Modelo Objeto-Relacional (Diagrama de Classe e Modelos django)
+- [X] Documentação com swagger (PDF nos docs)
+- [ ] CDU Principal Implementado - Frontend (Integrado com o backend)
+
+O que fizemos:
+- Ambiente no Codespaces criado e testado durante a reunião; banco Postgre com conexão (BD por usuário)
+- BE: ainda sem autenticacao e regras de negocio (focado em BE e Figma)
+- FE ainda não sendo implementado (ainda integrado dentro do devcontainer do BE)
+- O diagrama apresenta 3 container separados, mas a implementação atual traz BE e FE integrados (angular é iniciado no container do FE)
+
+Dificuldades:
+- Uso no Figma
+
+O que faremos?
+- Diagrama de Container (consertar protocolo de ligação ao BD e serviço externo)
+- Revisar relações da classe Meta (Categoria e TipoMeta)
+- CDU Principal Implementado - Frontend (Integrado com o backend)
+- Revisar Doc. Visão: foco em regras de negócio e requisitos funcionais
+- Revisar Figma (Cadastro, colocar * nos campos obrigatórios; desenvolver campo termos e políticas; falta Conta, Família, Dashboard e Configurações)
+
+
 # Reunião - 14/04/2026
 
 Entregas E1 (apresentação 12/05):
