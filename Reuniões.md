@@ -1,3 +1,28 @@
+# Reunião - 05/05/2026
+## Entregas E1 (apresentação 12/05):
+- [X] CDU Principal Implementado - Backend
+- [X] Documento de Riscos, Glossário
+- [X] Detalhamento do CDU Principal (CRUD Transações)
+- [X] Diagramas de Contexto, Container
+- [X] Modelo Objeto-Relacional (Diagrama de Classe e Modelos django)
+- [X] Documentação com swagger (PDF nos docs)
+- [ ] CDU Principal Implementado - Frontend (Integrado com o backend)
+
+## O que fizemos?
+- Revisar relações da classe Meta (Categoria e TipoMeta)
+- Revisar Figma (Cadastro, colocar * nos campos obrigatórios; desenvolver campo termos e políticas; falta Conta, Família, Dashboard e Configurações)
+
+## Dificuldades?
+
+## O que faremos?
+- CDU Principal Implementado - Frontend (Integrado com o backend): prioridade (Transações, Contas e Login)
+- Mergear na main a funcionalidade de autenticação
+- Diagrama de Container (consertar protocolo de ligação ao BD e serviço externo)
+- Revisar Doc. Visão: foco em regras de negócio e requisitos funcionais
+- Criar apresentação para a E1 (vídeo do sistema em funcionamento e slides)
+
+
+
 # Reunião - 28/04/2026
 ## Entregas E1 (apresentação 12/05):
 - [X] CDU Principal Implementado - Backend
