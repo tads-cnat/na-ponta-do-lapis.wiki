@@ -1,3 +1,40 @@
+# Reunião - 26/05/2026
+## Entregas E2 (apresentação 30/06):
+- [ ] Documento Arquitetural (Diagrama de Componentes)
+- [ ] Implementação de um Padrão de Projeto
+- [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs)
+- [ ] Filtros com Django Filter em pelo menos 2 CDUs 
+- [ ] Implementação de acesso a API externa
+- [ ] Documentação da API
+- [ ] Frontend dos CDUs implementados e integrados (4~6 CDUs)
+- [ ] Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+
+## O que fizemos?
+- Novo gerente: Eduardo
+- issues abertas para criação de telas do Front-End (dashboard, metas, perfil, landpage, família)
+- Remodelagem dos protótipos (Figma)
+- Feedback da apresentação
+- Diagramas: feito pacotes; container revisado
+
+## Dificuldades?
+-
+
+## O que faremos?
+- issues abertas para criação de telas do Front-End (dashboard, metas, perfil, landpage, família)
+- Frontend dos CDUs implementados e integrados (4~6 CDUs): escolher os CDUs para priorizar (Login, Família, Conta e Transação)
+  - Atualizar documento doc/cdu/cdu.md (legendas)
+- Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+- Implementação de acesso a API externa (identificar: cotação de moedas, login com Google)
+- Documento Arquitetural (Diagrama de Componentes)
+- Implementação de um Padrão de Projeto
+
+
+# Reunião - 19/05/2026
+- Apresentações da E1
+
+# Reunião - 12/05/2026
+- Apresentações da E1
+
 # Reunião - 05/05/2026
 ## Entregas E1 (apresentação 12/05):
 - [X] CDU Principal Implementado - Backend
