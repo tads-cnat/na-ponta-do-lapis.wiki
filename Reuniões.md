@@ -18,9 +18,10 @@
 - Definir API externa: OpenAI
 
 Site para gerar a chave: https://platform.openai.com/api-keys
-# pip install openai
 
 ```bash
+# pip install openai
+
 import os
 from openai import OpenAI
 
