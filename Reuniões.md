@@ -20,7 +20,6 @@
 Site para gerar a chave: https://platform.openai.com/api-keys
 # pip install openai
 
----CODIGO---
 ```bash
 import os
 from openai import OpenAI
@@ -41,7 +40,6 @@ completion = client.chat.completions.create(
 
 print(completion.choices.message.content)
 ```
----CODIGO---
 
 API Awesome: curl https://economia.awesomeapi.com.br/json/last/USD-BRL
 
