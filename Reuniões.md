@@ -21,11 +21,12 @@ Site para gerar a chave: https://platform.openai.com/api-keys
 # pip install openai
 
 ---CODIGO---
+```bash
 import os
 from openai import OpenAI
 
 # Inicializa o cliente apontando para o servidor do DeepSeek - 5mi de tokens, ChatGPT - $5
-'''client = OpenAI(
+client = OpenAI(
     base_url="https://api.deepseek.com",
     api_key="SUA_CHAVE_DE_API_DO_DEEPSEEK" # Pegue no painel da DeepSeek
 )
@@ -39,7 +40,7 @@ completion = client.chat.completions.create(
 )
 
 print(completion.choices.message.content)
-'''
+```
 ---CODIGO---
 
 API Awesome: curl https://economia.awesomeapi.com.br/json/last/USD-BRL
