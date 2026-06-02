@@ -1,3 +1,65 @@
+# Reunião - 02/06/2026
+## Entregas E2 (apresentação 30/06):
+- [ ] Documento Arquitetural (Diagrama de Componentes)
+- [ ] Implementação de um Padrão de Projeto
+- [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs)
+- [ ] Filtros com Django Filter em pelo menos 2 CDUs 
+- [ ] Implementação de acesso a API externa
+- [ ] Documentação da API
+- [ ] Frontend dos CDUs implementados e integrados (4~6 CDUs)
+- [ ] Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+
+## O que fizemos?
+- Prototipagem das telas (Modo escuro)
+- Conserto de inconsistência no BE de Conta (permitir um banco associado a mais de um cliente)
+
+
+- Facilitação do preenchimento dos formulários (/gastos - UPLOAD de arquivo para ser enviado a IA, criar prompt padrão e solicitar formato de saída - JSON?; criar parser para ler o JSON e criar dados com base nos endpoints)
+- Definir API externa: OpenAI
+
+Site para gerar a chave: https://platform.openai.com/api-keys
+# pip install openai
+
+---CODIGO---
+import os
+from openai import OpenAI
+
+# Inicializa o cliente apontando para o servidor do DeepSeek - 5mi de tokens, ChatGPT - $5
+client = OpenAI(
+    base_url="https://api.deepseek.com",
+    api_key="SUA_CHAVE_DE_API_DO_DEEPSEEK" # Pegue no painel da DeepSeek
+)
+
+completion = client.chat.completions.create(
+    model="deepseek-v4-flash", # Ou utilize o "deepseek-v4-pro"
+    messages=[
+        {"role": "system", "content": "Você é um assistente prestativo."},
+        {"role": "user", "content": "Explique o que é uma API."}
+    ]
+)
+
+print(completion.choices.message.content)
+
+---CODIGO---
+
+API Awesome: curl https://economia.awesomeapi.com.br/json/last/USD-BRL
+
+
+## Dificuldades?
+-
+
+## O que faremos?
+- issues abertas para criação de telas do Front-End (dashboard, metas, perfil, landpage, família)
+- Frontend dos CDUs implementados e integrados (4~6 CDUs): escolher os CDUs para priorizar (Login, Família, Conta e Transação)
+  - Atualizar documento doc/cdu/cdu.md (legendas)
+- Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+- Implementação de acesso a API externa (identificar: cotação de moedas - AwesomeAPI, login com Google)
+- Documento Arquitetural (Diagrama de Componentes)
+- Implementação de um Padrão de Projeto
+- Criar Gráfico da tela Contas
+
+
+
 # Reunião - 26/05/2026
 ## Entregas E2 (apresentação 30/06):
 - [ ] Documento Arquitetural (Diagrama de Componentes)
