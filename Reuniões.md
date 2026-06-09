@@ -2,6 +2,33 @@
 ## Entregas E2 (apresentação 30/06):
 - [ ] Documento Arquitetural (Diagrama de Componentes)
 - [ ] Implementação de um Padrão de Projeto
+- [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs - dois modelos, dois joins - mostrar transações dos usuários na conta, saque, pagamento; transações fora do padrão - faixa de gastos e ao extrapolar gera alerta)
+- [ ] Filtros com Django Filter em pelo menos 2 CDUs 
+- [ ] Implementação de acesso a API externa
+- [ ] Documentação da API (Swagger final)
+- [ ] Frontend dos CDUs implementados e integrados (4~6 CDUs)
+- [ ] Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+
+## O que fizemos?
+- issues abertas para criação de telas do Front-End (metas)
+- Frontend dos CDUs implementados e integrados (4~6 CDUs): escolher os CDUs para priorizar (Conta e Transação)
+- Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio (Login, Família)
+
+## Dificuldades?
+
+## O que faremos?
+- issues abertas para criação de telas do Front-End (dashboard, perfil, landpage, família)
+- Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio (Conta e Transação)
+- Implementação de acesso a API externa (identificar: cotação de moedas - AwesomeAPI, login com Google)
+- Documento Arquitetural (Diagrama de Componentes)
+- Implementação de um Padrão de Projeto (Factory - metas)
+- Criar Gráfico da tela Contas
+- Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs - Descrição: integração entre dois modelos, dois joins - ex: mostrar transações dos usuários na conta, saque, pagamento; transações fora do padrão - faixa de gastos e ao extrapolar gera alerta)
+
+# Reunião - 02/06/2026
+## Entregas E2 (apresentação 30/06):
+- [ ] Documento Arquitetural (Diagrama de Componentes)
+- [ ] Implementação de um Padrão de Projeto
 - [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs)
 - [ ] Filtros com Django Filter em pelo menos 2 CDUs 
 - [ ] Implementação de acesso a API externa
