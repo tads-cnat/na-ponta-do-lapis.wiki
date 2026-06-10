@@ -1,4 +1,4 @@
-# Reunião - 02/06/2026
+# Reunião - 09/06/2026
 ## Entregas E2 (apresentação 30/06):
 - [ ] Documento Arquitetural (Diagrama de Componentes)
 - [ ] Implementação de um Padrão de Projeto
