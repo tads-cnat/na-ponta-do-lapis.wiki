@@ -1,3 +1,36 @@
+# Reunião - 16/06/2026
+## Entregas E2 (apresentação 30/06):
+- [X] Documento Arquitetural (Diagrama de Componentes)
+- [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs)
+- [ ] Implementação de um Padrão de Projeto
+- [ ] Filtros com Django Filter em pelo menos 2 CDUs 
+- [ ] Implementação de acesso a API externa
+- [ ] Documentação da API (Swagger final)
+- [ ] Frontend dos CDUs implementados e integrados (4~6 CDUs - Perfil, Família, Metas, Transação, Conta)
+- [ ] Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+
+## O que fizemos?
+- Documento Arquitetural (Diagrama de Componentes)
+- Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs - Descrição: integração entre dois modelos, dois joins - ex: mostrar transações dos usuários na conta, saque, pagamento; transações fora do padrão - faixa de gastos e ao extrapolar gera alerta)
+
+## Dificuldades?
+- Problema no Codespace a ser consertado ao final da implementação
+
+## O que faremos?
+- Foco:
+  - Criar Gráfico da tela Contas
+  - Implementação de acesso a API externa (identificar: cotação de moedas - AwesomeAPI, login com Google)
+
+- Finalizar:
+  - Implementação de um Padrão de Projeto (Factory - metas)
+  - Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio (Conta e Transação)
+  - Consultas Avançadas com objetos ORM dos CDUs implementados (A fazer: Conta e Metas; 2 feitos - Transações e Família: feito no BE, falta FE)
+  - Filtros com Django Filter em pelo menos 2 CDUs (implementado no BE, falta FE)
+  - Frontend dos CDUs implementados e integrados (4~6 CDUs - Perfil - 80%, Família - 30%, Metas - 70%, Transação - 90%, Conta - 90%)
+  - issues abertas para criação de telas do Front-End (dashboard - 0%, landpage - 0%, perfil,  família)
+  - Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+
+
 # Reunião - 09/06/2026
 ## Entregas E2 (apresentação 30/06):
 - [ ] Documento Arquitetural (Diagrama de Componentes)
