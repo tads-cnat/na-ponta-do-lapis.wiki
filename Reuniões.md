@@ -1,3 +1,37 @@
+# Reunião - 23/06/2026
+## Entregas E2 (apresentação 30/06):
+- [X] Documento Arquitetural (Diagrama de Componentes)
+- [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs)
+- [X] Implementação de um Padrão de Projeto
+- [X] Filtros com Django Filter em pelo menos 2 CDUs 
+- [ ] Implementação de acesso a API externa
+- [ ] Documentação da API (Swagger final)
+- [ ] Frontend dos CDUs implementados e integrados (4~6 CDUs - Perfil, Família, Metas, Transação, Conta)
+- [ ] Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio
+
+## O que fizemos?
+- Filtros com Django Filter em pelo menos 2 CDUs (implementado no BE, falta FE)
+- Testamos a implmentação no Codespaces
+  - npm install && npm run frontend (só na 1° execução - y) && 
+
+## Dificuldades?
+
+## O que faremos?
+- Foco:
+  - Criar Gráfico da tela Contas
+  - Implementação de acesso a API externa (identificar: cotação de moedas - AwesomeAPI - Parcial, login com Google)
+- Finalizar:
+  - Implementação de um Padrão de Projeto (Factory - metas)
+  - Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio (Conta e Transação)
+  - Consultas Avançadas com objetos ORM dos CDUs implementados (A fazer: Conta e Metas; 2 feitos - Transações e Família: feito no BE, falta FE)
+  - Frontend dos CDUs implementados e integrados (4~6 CDUs - Perfil - 80%, Família - 30%, Metas - 70%, Transação - 90%, Conta - 90%)
+  - issues abertas para criação de telas do Front-End (dashboard - 0%, landpage - 100%, perfil,  família)
+  - Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio (60%)
+- Vídeo para o WTADS
+
+
+
+
 # Reunião - 16/06/2026
 ## Entregas E2 (apresentação 30/06):
 - [X] Documento Arquitetural (Diagrama de Componentes)
