@@ -1,9 +1,9 @@
 # Reunião - 23/06/2026
 ## Entregas E2 (apresentação 30/06):
 - [X] Documento Arquitetural (Diagrama de Componentes)
-- [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs)
 - [X] Implementação de um Padrão de Projeto
 - [X] Filtros com Django Filter em pelo menos 2 CDUs 
+- [ ] Consultas Avançadas com objetos ORM dos CDUs implementados (4~6 CDUs)
 - [ ] Implementação de acesso a API externa
 - [ ] Documentação da API (Swagger final)
 - [ ] Frontend dos CDUs implementados e integrados (4~6 CDUs - Perfil, Família, Metas, Transação, Conta)
@@ -12,7 +12,8 @@
 ## O que fizemos?
 - Filtros com Django Filter em pelo menos 2 CDUs (implementado no BE, falta FE)
 - Testamos a implmentação no Codespaces
-  - npm install && npm run frontend (só na 1° execução - y) && 
+  - npm install && npm run frontend (só na 1° execução - y) && npm run dev (script já lança do BE) / liberar portas do FE e BE (CI valida se FE e BE estão Ok)
+- Ver API externa para ler PDF de fatura (Gemini com 100 reqs por dia)
 
 ## Dificuldades?
 
@@ -27,10 +28,7 @@
   - Frontend dos CDUs implementados e integrados (4~6 CDUs - Perfil - 80%, Família - 30%, Metas - 70%, Transação - 90%, Conta - 90%)
   - issues abertas para criação de telas do Front-End (dashboard - 0%, landpage - 100%, perfil,  família)
   - Detalhamento dos CDUs implementados (4~6 CDUs) e regras de negócio (60%)
-- Vídeo para o WTADS
-
-
-
+- Apresentação da E2 (imagens nitidas, sem fundo preto, visíveis; documentos extensos devem ser abreviados); Vídeo para o WTADS
 
 # Reunião - 16/06/2026
 ## Entregas E2 (apresentação 30/06):
