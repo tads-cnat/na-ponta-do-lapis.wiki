@@ -11,7 +11,18 @@
 | | Análise de Cobertura (requisitos e código)<br>Teste de API<br>Testes Não-funcionais<br>Avaliação empírica | Testes de Software |
 
 ## O que fizemos?
+- Tema Escuro
+- Recuperação de conta
+- Lançamento APK e WEB
+- Login Com google
+- Mascote
+- Animações no front
+- Relatorio
 
 ## Dificuldades?
 
 ## O que faremos?
+- Planejamento Financeiro (Vinicius, Wagner e Erick)
+- Empirica (Todos)
+- Testes de API(Todos)
+- Restante da implentação das issues (Bruno, Eduardo, Pedro, Lucas)
